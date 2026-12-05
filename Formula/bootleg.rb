@@ -4,8 +4,8 @@
 class Bootleg < Formula
   desc "Discover and manage your Bootleg containers"
   homepage "https://github.com/bootlegcode/bootleg-cli"
-  url "https://github.com/bootlegcode/bootleg-cli/releases/download/v0.1.3/bootleg-linux-x86_64-musl"
-  sha256 "1f9ca05576e72a641a6abbb03d553da5a9a8aaac730f2db2443fec136fb88a73"
+  url "https://github.com/bootlegcode/bootleg-cli/releases/download/v0.1.4/bootleg-linux-x86_64-musl"
+  sha256 "ea655d2ed400b36d56adc02a605b1de815d8c7c678a30f4fc2969f01013a2d92"
   license "BUSL-1.1"
 
   depends_on "fzf"
@@ -13,12 +13,12 @@ class Bootleg < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bootlegcode/bootleg-cli/releases/download/v0.1.3/bootleg-macos-aarch64"
-      sha256 "ee3394a701e3efac2582441c43b16b21bddd3eedded685ba5e0116468b6a5949"
+      url "https://github.com/bootlegcode/bootleg-cli/releases/download/v0.1.4/bootleg-macos-aarch64"
+      sha256 "f1ec870249f0f585732ae08648189ab16240dc4eadab29c30253ddfafebb7380"
     end
     on_intel do
-      url "https://github.com/bootlegcode/bootleg-cli/releases/download/v0.1.3/bootleg-macos-x86_64"
-      sha256 "234cd92d99757dfa58331f43bc5904cb589ef2ee5234a9327eb8d13300df7c67"
+      url "https://github.com/bootlegcode/bootleg-cli/releases/download/v0.1.4/bootleg-macos-x86_64"
+      sha256 "4d07540196832d9356a5dda117e473240d617da7a7e753b0a1ef7ee1010b7d98"
     end
   end
 
